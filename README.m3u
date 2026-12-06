@@ -62,11 +62,9 @@ http://207.56.13.146:81/cdnlive/cctv7.m3u8
 #EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png",CCTV-7
 http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png",CCTV-8
-http://bztv.tvbus.cc:8081/cdnlive/cctv8.m3u8
+http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png",CCTV-8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-#EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png",CCTV-8
-http://207.56.13.146:81/cdnlive/cctv8.m3u8
+http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png",CCTV-9
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 group-title="📺央视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png",CCTV-9
