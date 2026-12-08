@@ -198,11 +198,9 @@ http://107.150.60.122/live/cqwshd.m3u8
 #EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png",东方卫视
 http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png",东方卫视
-http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+http://101.66.194.151:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png",东方卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
-#EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png",东方卫视
-http://107.150.60.122/live/dfwshd.m3u8
+http://101.66.195.54:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png",东南卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 #EXTINF:-1 group-title="📡卫视频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png",东南卫视
